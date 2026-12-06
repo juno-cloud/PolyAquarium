@@ -1,4 +1,4 @@
-# PolyAquarium
+# PolyAquarium screensaver
 
 ワイヤーフレームの魚が泳ぐ、Windows 10 / 11 用の3Dスクリーンセーバーです。5種類のカラーテーマと時計表示に対応しています。
 
