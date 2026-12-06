@@ -23,11 +23,11 @@ Windows用スクリーンセーバー（`.scr`）は **Lite版** と **通常版
 Two editions are available for Windows with identical features and visuals.  
 Try the lightweight **Lite Edition** first. If Windows prompts you to install `.NET`, you can either follow the prompt to install it, or simply download the **Standard Edition** instead if you're unsure or prefer no extra setup.
 
-- **[Lite版をダウンロード](https://github.com/juno-cloud/PolyAquarium/raw/main/PolyAquarium-Lite.scr)** ／ **[Download Lite](https://github.com/juno-cloud/PolyAquarium/raw/main/PolyAquarium-Lite.scr)**（約 2 MB）
+- **[Lite版をダウンロード](https://github.com/juno-cloud/PolyAquarium/releases/download/v1.0.0/PolyAquarium-Lite.scr)** ／ **[Download Lite](https://github.com/juno-cloud/PolyAquarium/releases/download/v1.0.0/PolyAquarium-Lite.scr)**（約 2 MB）
   - **まずはこれからお試しください。** PCに `.NET 8` 実行環境が入っていればそのまま動作します（未導入の場合はインストール案内が表示されます）。
   - **Try this one first.** Runs immediately if `.NET 8 Windows Desktop Runtime` is already on your PC (prompts to install if missing).
 
-- **[通常版をダウンロード](https://github.com/juno-cloud/PolyAquarium/raw/main/PolyAquarium.scr)** ／ **[Download Standard](https://github.com/juno-cloud/PolyAquarium/raw/main/PolyAquarium.scr)**（約 69 MB）
+- **[通常版をダウンロード](https://github.com/juno-cloud/PolyAquarium/releases/download/v1.0.0/PolyAquarium.scr)** ／ **[Download Standard](https://github.com/juno-cloud/PolyAquarium/releases/download/v1.0.0/PolyAquarium.scr)**（約 69 MB）
   - 実行環境（`.NET 8`）が最初から全部入った単一ファイル版です。Lite版で案内が出てよくわからない場合や、これ1つだけで動かしたい場合はこちらを使ってください。
   - All-in-one single-file build with the `.NET 8` runtime bundled. Use this if you want everything self-contained with no runtime prompt.
 
