@@ -119,5 +119,6 @@ Click **Settings** in the Windows Screen Saver Settings window to configure the 
 
 - **個人利用OK**：ご自身のPCでの個人的な利用は無料でご自由にお使いいただけます。
 - **再配布・販売・改変は禁止**：本ソフトウェアを他サイトや別サービスへ転載してダウンロード可能にすること（二次配布）、販売すること、商用目的で利用すること、および改変・解析（逆コンパイル等）することは禁止します。紹介される際は、ファイル直リンクではなくこのページのURLをご案内ください。
-Free for personal, non-commercial use on your own devices.
+
+Free for personal, non-commercial use on your own devices.  
 Redistribution (hosting or mirroring on external sites), resale, commercial use, modification, or reverse engineering of this software is strictly prohibited. Please link to this page when sharing.
