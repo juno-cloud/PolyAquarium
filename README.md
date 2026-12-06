@@ -4,7 +4,7 @@
 
 A 3D wireframe fish screensaver for Windows 10 / 11, featuring five color themes and an optional digital clock.
 
-![PolyAquarium（Neon / 時計表示）](images/theme-neon.png)
+![PolyAquarium](images/cover.jpg)
 
 ## 特徴 ／ Features
 
