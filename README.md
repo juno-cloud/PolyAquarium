@@ -51,6 +51,8 @@ The defining feature is the contrast between the stylish low-polygon geometry an
 - **[Download Lite](https://github.com/juno-cloud/PolyAquarium/releases/download/v1.0.0/PolyAquarium-Lite.zip)** (about 0.8 MB) — Zip with readme included. Runs immediately if `.NET 8 Windows Desktop Runtime` is already installed (prompts to install if missing).
 - **[Download Standard](https://github.com/juno-cloud/PolyAquarium/releases/download/v1.0.0/PolyAquarium.zip)** (about 64 MB) — Zip with readme included. All-in-one build with the `.NET 8` runtime bundled, no runtime prompt.
 
+> 💡 **How to install**: After downloading, **unzip (extract) the `.zip` file**, then **right-click the `.scr` file inside and select "Install"** (on Windows 11, click **Show more options** → **Install** if needed).
+
 <a id="installation"></a>
 ## 💾 Installation
 
@@ -170,6 +172,8 @@ If you enjoy PolyAquarium, you can support its development via [GitHub Sponsors]
 
 - **[Lite版をダウンロード](https://github.com/juno-cloud/PolyAquarium/releases/download/v1.0.0/PolyAquarium-Lite.zip)**（約 0.8 MB）— readme同梱のzip版です。PCに `.NET 8 Windows Desktop Runtime` が入っていればそのまま動作します（未導入の場合はインストール案内が表示されます）。
 - **[通常版をダウンロード](https://github.com/juno-cloud/PolyAquarium/releases/download/v1.0.0/PolyAquarium.zip)**（約 64 MB）— readme同梱のzip版です。実行環境（`.NET 8`）が最初から全部入った単一ファイル版で、追加の案内は出ません。
+
+> 💡 **インストール方法**：ダウンロードしたら **`.zip` ファイルを解凍（右クリック →「すべて展開」）し、出てきた `.scr` ファイルを右クリックして「インストール」** を選んでください（Windows 11 でメニューに出ない場合は「その他のオプションを確認」→「インストール」）。
 
 <a id="installation-ja"></a>
 ## 💾 インストール / Installation
