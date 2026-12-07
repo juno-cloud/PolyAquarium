@@ -1,1 +1,141 @@
-IyDwn5CgIFBvbHlBcXVhcml1bSBzY3JlZW5zYXZlcgoKIVtQb2x5QXF1YXJpdW1dKGltYWdlcy9jb3Zlci5qcGcpCgoKWyFbRG93bmxvYWRzXShodHRwczovL2ltZy5zaGllbGRzLmlvL2dpdGh1Yi9kb3dubG9hZHMvanVuby1jbG91ZC9Qb2x5QXF1YXJpdW0vdG90YWwpXShodHRwczovL2dpdGh1Yi5jb20vanVuby1jbG91ZC9Qb2x5QXF1YXJpdW0vcmVsZWFzZXMpIFshW0xpY2Vuc2VdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvTGljZW5zZS1QZXJzb25hbCUyMFVzZSUyME9ubHktYmx1ZSldKCNsaWNlbnNlLWphKSBbIVtTcG9uc29yXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL1Nwb25zb3ItZmY2OWI0P2xvZ289Z2l0aHVic3BvbnNvcnMmbG9nb0NvbG9yPXdoaXRlKV0oaHR0cHM6Ly9naXRodWIuY29tL3Nwb25zb3JzL2p1bm8tY2xvdWQpCgrjg53jg6rjgrTjg7Pjga7prZrjgYzjg6rjgqLjg6vjgavms7PjgZDjgIHjg4fjgrnjgq/jgavjgYLjgovjgaDjgZHjgafntKDmlbXjgarpm7Dlm7LmsJfjgavjgarjgovjgIHjg5/jg4vjg57jg6vjg4fjgrbjgqTjg7Pjgafjgqrjgrfjg6Pjg6zjgarjgrnjgq/jg6rjg7zjg7Pjgrvjg7zjg5Djg7zjgafjgZnjgIIKCiMjIPCfk5Eg55uu5qyhCgotIFvwn5OlIOODgOOCpuODs+ODreODvOODiV0oI2Rvd25sb2FkLWphKQotIFvwn5K+IOOCpOODs+OCueODiOODvOODq+OBruazqOaEj+eCuV0oI2luc3RhbGwtamEpCi0gW/Cfjqgg44OH44K244Kk44OzXSgjZGVzaWduLWphKQotIFvwn5SnIOioreWuml0oI3NldHRpbmdzLWphKQotIFvwn5OcIOODqeOCpOOCu+ODs+OCuV0oI2xpY2Vuc2UtamEpCi0gW/Cfh6zwn4enIEVuZ2xpc2ggdmVyc2lvbl0oI2VuZ2xpc2gpCgo8YSBpZD0iZG93bmxvYWQtamEiPjwvYT4KIyMg8J+TpSDjg4Djgqbjg7Pjg63jg7zjg4kKCioq6L+344Gj44Gf44KJ6YCa5bi454mI77yI57SENjRNQu+8ie+8mui/veWKoOOCpOODs+OCueODiOODvOODq+OBquOBl+OBp+OBneOBruOBvuOBvuWLleOBj+OAguWuuemHj+OCkuWwj+OBleOBj+OBl+OBn+OBhOOBquOCiSBMaXRl54mI77yI57SEMC44TULjgIEuTkVUIDgg44GM5b+F6KaB77yJ44CCKioKCi0gKipbTGl0ZeeJiOOCkuODgOOCpuODs+ODreODvOODiV0oaHR0cHM6Ly9naXRodWIuY29tL2p1bm8tY2xvdWQvUG9seUFxdWFyaXVtL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjAuMC9Qb2x5QXF1YXJpdW0tTGl0ZS56aXApKirvvIjntIQgMC44IE1C77yJ4oCUIHJlYWRtZeWQjOaiseOBrnppcOeJiOOBp+OBmeOAggotICoqW+mAmuW4uOeJiOOCkuODgOOCpuODs+ODreODvOODiV0oaHR0cHM6Ly9naXRodWIuY29tL2p1bm8tY2xvdWQvUG9seUFxdWFyaXVtL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjAuMC9Qb2x5QXF1YXJpdW0uemlwKSoq77yI57SEIDY0IE1C77yJ4oCUIHJlYWRtZeWQjOaiseOBrnppcOeJiOOBp+OBmeOAggoK4oC7IExpdGXniYjjga8gLk5FVCA4IOOBjOW/heimgeOBp+OBmeOAguWFpeOBo+OBpuOBhOOBpuOCguODkOODvOOCuOODp+ODs+OBjOWPpOOBhOOBqOabtOaWsOOCkuaxguOCgeOCieOCjOOCi+OBruOBp+OAgeOBneOBruOBqOOBjeOBr+ahiOWGheOBq+W+k+OBo+OBpuabtOaWsOOBl+OBpuOBj+OBoOOBleOBhOOAggoK5a++5b+cT1PvvJpXaW5kb3dzIDEwIC8gMTEKCjxhIGlkPSJpbnN0YWxsLWphIj48L2E+CiMjIPCfkr4g44Kk44Oz44K544OI44O844Or44Gu5rOo5oSP54K5CgoxLiDjg4Djgqbjg7Pjg63jg7zjg4njgZfjgZ8gYC56aXBgIOODleOCoeOCpOODq+OCkuino+WHjeOBl+OAgeS4reOBriBgLnNjcmAg44OV44Kh44Kk44Or44KS5Y+W44KK5Ye644GX44G+44GZ44CCCjIuIGAuc2NyYCDjg5XjgqHjgqTjg6vjgpLlj7Pjgq/jg6rjg4Pjgq/jgZfjgIEqKuOAjOOCpOODs+OCueODiOODvOODq+OAjSoqIOOCkumBuOaKnuOBl+OBvuOBmeOAgldpbmRvd3MgMTEg44Gn44CM44Kk44Oz44K544OI44O844Or44CN44GM44Oh44OL44Ol44O844Gr6KGo56S644GV44KM44Gq44GE5aC05ZCI44Gv44CBKirjgIzjgZ3jga7ku5bjga7jgqrjg5fjgrfjg6fjg7PjgpLnorroqo3jgI0qKiDjgpLplovjgY/jgYvjgIFgLnNjcmAg44OV44Kh44Kk44Or44KSIGBDOlxXaW5kb3dzXFN5c3RlbTMyYO+8iOOBvuOBn+OBryBgQzpcV2luZG93c2DvvInjgbjjgrPjg5Tjg7zjgZfjgabjgY/jgaDjgZXjgYTjgIIKMy4g6ZaL44GE44Gf44CM44K544Kv44Oq44O844Oz44K744O844OQ44O844Gu6Kit5a6a44CN55S76Z2i44Gn5b6F44Gh5pmC6ZaT44KS5oyH5a6a44GX44GmICoq44CMT0vjgI0qKiDjgpLmirzjgZnjgajlrozkuobjgafjgZnjgIIKCj4g4pqg77iPIOODluODqeOCpuOCtuOBq+OAjOS4gOiIrOeahOOBq+ODgOOCpuODs+ODreODvOODieOBleOCjOOBpuOBhOOBvuOBm+OCk+OAjeOBquOBqeOBqOihqOekuuOBleOCjOOBn+WgtOWQiOOBryAqKuOAjOS/neWtmOOAjSoqIOOCkumBuOOCk+OBp+OBj+OBoOOBleOBhOOAguOCpOODs+OCueODiOODvOODq+aZguOChOWIneWbnuWun+ihjOaZguOBq+OAgVdpbmRvd3MgU21hcnRTY3JlZW4g44Gu44CMV2luZG93cyDjgavjgojjgaPjgaYgUEMg44GM5L+d6K2344GV44KM44G+44GX44Gf44CN44KE44CB44Km44Kk44Or44K55a++562W44K944OV44OI44Gu6K2m5ZGK44GM5Ye644KL5aC05ZCI44GM44GC44KK44G+44GZ44CC5YCL5Lq66ZaL55m644K944OV44OI44G444Gu56K66KqN6KGo56S644Gn44CB44Km44Kk44Or44K544Gn44Gv44GC44KK44G+44Gb44KT44CCU21hcnRTY3JlZW4g44GvICoq44CM6Kmz57Sw5oOF5aCx44CN4oaS44CM5a6f6KGM44CNKiog44Gn6YCy44KB44G+44GZ44CCCgo8YSBpZD0iZGVzaWduLWphIj48L2E+CiMjIPCfjqgg44OH44K244Kk44OzCgojIyMgRGVlcCBOYXZ577yI5r+D57S677yJCiFbRGVlcCBOYXZ5XShpbWFnZXMvdGhlbWUtZGVlcC1uYXZ5LnBuZykKCiMjIyBDeWJlciBNaW5077yI44K144Kk44OQ44O844Of44Oz44OI77yJCiFbQ3liZXIgTWludF0oaW1hZ2VzL3RoZW1lLWN5YmVybWludC1jYWZlLmpwZykKCiMjIyBOZW9u77yI44ON44Kq44Oz77yJCiFbTmVvbl0oaW1hZ2VzL3RoZW1lLW5lb24tcm9vbS5qcGcpCgojIyMgRS1JbmvvvIhF44Kk44Oz44Kv77yJCiFbRS1JbmtdKGltYWdlcy90aGVtZS1lLWluay1kZXNrLmpwZykKCiMjIyBHYW1lIEJvee+8iOOCsuODvOODoOODnOODvOOCpO+8iQohW0dhbWUgQm95XShpbWFnZXMvdGhlbWUtZ2FtZWJveS1sYXB0b3AuanBnKQoKPGEgaWQ9InNldHRpbmdzLWphIj48L2E+CiMjIPCflKcg6Kit5a6aCgrprZrjga7mlbDjgIHms7PjgZDpgJ/jgZXjgIHmsLTojYnjga7jgqrjg7Pjg7vjgqrjg5XjgYzjgafjgY3jgb7jgZnjgILku5bjgavjgoLjgIHpnaLloZfjgorjga7jgqrjg7Pjg7vjgqrjg5XjgIHjg4bjg7zjg57jga7liIfjgormm7/jgYjvvIjjg6njg7Pjg4Djg6DjgoLjgYLjgorjgb7jgZnvvInjgIHmmYLoqIjooajnpLrjga7jgqrjg7Pjg7vjgqrjg5XjgYzjgafjgY3jgb7jgZnjgIIKCjxhIGlkPSJsaWNlbnNlLWphIj48L2E+CiMjIPCfk5wg44Op44Kk44K744Oz44K5CgrCqSBqdW5vLWNsb3VkLiBBbGwgcmlnaHRzIHJlc2VydmVkLgoKLSAqKuWAi+S6uuWIqeeUqE9LKirvvJrjgZToh6rouqvjga5QQ+OBp+OBruWAi+S6uueahOODu+mdnuWVhueUqOWIqeeUqOOBr+eEoeaWmeOBp+OBlOWIqeeUqOOBhOOBn+OBoOOBkeOBvuOBmeOAggotICoq5YaN6YWN5biD44O76LKp5aOy44O75pS55aSJ44Gv56aB5q2iKirvvJrmnKzjgr3jg5Xjg4jjgqbjgqfjgqLjgpLku5bjgrXjgqTjg4jjgoTjgrXjg7zjg5PjgrnjgbjjgqLjg4Pjg5fjg63jg7zjg4njg7vosqnlo7Ljg7vmlLnlpInjgZnjgovjgZPjgajjgpLnpoHmraLjgZfjgb7jgZnjgILlhbHmnInjgZnjgovpmpvjga/jgZPjga7jg5rjg7zjgrjjgbjjga7jg6rjg7Pjgq/jgpLjgYrpoZjjgYTjgZfjgb7jgZnjgIIKCi0tLQoKPGEgaWQ9ImVuZ2xpc2giPjwvYT4KIyDwn4es8J+HpyBFbmdsaXNoIHZlcnNpb24KCiFbUG9seUFxdWFyaXVtXShpbWFnZXMvY292ZXIuanBnKQoKClshW0Rvd25sb2Fkc10oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9naXRodWIvZG93bmxvYWRzL2p1bm8tY2xvdWQvUG9seUFxdWFyaXVtL3RvdGFsKV0oaHR0cHM6Ly9naXRodWIuY29tL2p1bm8tY2xvdWQvUG9seUFxdWFyaXVtL3JlbGVhc2VzKSBbIVtMaWNlbnNlXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0xpY2Vuc2UtUGVyc29uYWwlMjBVc2UlMjBPbmx5LWJsdWUpXSgjbGljZW5zZSkgWyFbU3BvbnNvcl0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9TcG9uc29yLWZmNjliND9sb2dvPWdpdGh1YnNwb25zb3JzJmxvZ29Db2xvcj13aGl0ZSldKGh0dHBzOi8vZ2l0aHViLmNvbS9zcG9uc29ycy9qdW5vLWNsb3VkKQoKQSBtaW5pbWFsaXN0LCBzdHlsaXNoIHNjcmVlbnNhdmVyIHdoZXJlIGxvdy1wb2x5IGZpc2ggc3dpbSB3aXRoIGxpZmVsaWtlIG1vdGlvbiDigJQganVzdCBoYXZpbmcgaXQgb24geW91ciBkZXNrIGNyZWF0ZXMgYSBsb3ZlbHkgYXRtb3NwaGVyZS4KCiMjIPCfk5EgQ29udGVudHMKCi0gW/Cfk6UgRG93bmxvYWRdKCNkb3dubG9hZCkKLSBb8J+SviBJbnN0YWxsYXRpb24gbm90ZXNdKCNpbnN0YWxsKQotIFvwn46oIERlc2lnbl0oI2Rlc2lnbikKLSBb8J+UpyBTZXR0aW5nc10oI3NldHRpbmdzKQotIFvwn5OcIExpY2Vuc2VdKCNsaWNlbnNlKQoKPGEgaWQ9ImRvd25sb2FkIj48L2E+CiMjIPCfk6UgRG93bmxvYWQKCioqTm90IHN1cmUgd2hpY2ggdG8gY2hvb3NlPyBDaG9vc2UgU3RhbmRhcmQgKGFib3V0IDY0IE1CKTogaXQgd29ya3Mgb3V0IG9mIHRoZSBib3gsIHdpdGggbm8gZXh0cmEgaW5zdGFsbC4gV2FudCBhIHNtYWxsZXIgZG93bmxvYWQ/IENob29zZSBMaXRlIChhYm91dCAwLjggTUIsIHJlcXVpcmVzIC5ORVQgOCkuKioKCi0gKipbRG93bmxvYWQgTGl0ZV0oaHR0cHM6Ly9naXRodWIuY29tL2p1bm8tY2xvdWQvUG9seUFxdWFyaXVtL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjAuMC9Qb2x5QXF1YXJpdW0tTGl0ZS56aXApKiogKGFib3V0IDAuOCBNQikg4oCUIFppcCB3aXRoIHJlYWRtZSBpbmNsdWRlZC4KLSAqKltEb3dubG9hZCBTdGFuZGFyZF0oaHR0cHM6Ly9naXRodWIuY29tL2p1bm8tY2xvdWQvUG9seUFxdWFyaXVtL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjAuMC9Qb2x5QXF1YXJpdW0uemlwKSoqIChhYm91dCA2NCBNQikg4oCUIFppcCB3aXRoIHJlYWRtZSBpbmNsdWRlZC4KCk5vdGU6IExpdGUgcmVxdWlyZXMgLk5FVCA4LiBFdmVuIGlmIC5ORVQgaXMgYWxyZWFkeSBpbnN0YWxsZWQsIHlvdSBtYXkgYmUgYXNrZWQgdG8gdXBkYXRlIGl0IHdoZW4gdGhlIHZlcnNpb24gaXMgdG9vIG9sZCDigJQgcGxlYXNlIGZvbGxvdyB0aGUgcHJvbXB0IGluIHRoYXQgY2FzZS4KClJlcXVpcmVzIFdpbmRvd3MgMTAgLyAxMS4KCjxhIGlkPSJpbnN0YWxsIj48L2E+CiMjIPCfkr4gSW5zdGFsbGF0aW9uIG5vdGVzCgoxLiBVbnppcCB0aGUgZG93bmxvYWRlZCBgLnppcGAgZmlsZSBhbmQgdGFrZSBvdXQgdGhlIGAuc2NyYCBmaWxlIGluc2lkZS4KMi4gUmlnaHQtY2xpY2sgdGhlIGAuc2NyYCBmaWxlIGFuZCBzZWxlY3QgKipJbnN0YWxsKiouIE9uIFdpbmRvd3MgMTEsIGlmICoqSW5zdGFsbCoqIGRvZXMgbm90IGFwcGVhciBpbiB0aGUgbWVudSwgb3BlbiAqKlNob3cgbW9yZSBvcHRpb25zKiogZmlyc3QsIG9yIGNvcHkgdGhlIGAuc2NyYCBmaWxlIGludG8gYEM6XFdpbmRvd3NcU3lzdGVtMzJgIChvciBgQzpcV2luZG93c2ApLgozLiBJbiB0aGUgU2NyZWVuIFNhdmVyIFNldHRpbmdzIHdpbmRvdywgc2V0IHlvdXIgaWRsZSB3YWl0IHRpbWUgYW5kIGNsaWNrICoqT0sqKi4KCj4g4pqg77iPIElmIHlvdXIgYnJvd3NlciBzYXlzIHRoZSBmaWxlICJpc24ndCBkb3dubG9hZGVkIG9mdGVuIiBvciBzaW1pbGFyLCBjaG9vc2UgKipLZWVwKiouIER1cmluZyBpbnN0YWxsYXRpb24gb3Igb24gZmlyc3QgcnVuLCBXaW5kb3dzIFNtYXJ0U2NyZWVuICgiV2luZG93cyBwcm90ZWN0ZWQgeW91ciBQQyIpIG9yIHlvdXIgYW50aXZpcnVzIHNvZnR3YXJlIG1heSBzaG93IGEgd2FybmluZy4gVGhpcyBpcyBhIHN0YW5kYXJkIGNoZWNrIGZvciBpbmRlcGVuZGVudGx5IGRldmVsb3BlZCBzb2Z0d2FyZSDigJQgaXQgZG9lcyBub3QgbWVhbiB0aGUgZmlsZSBpcyBhIHZpcnVzLiBPbiBTbWFydFNjcmVlbiwgY2hvb3NlICoqTW9yZSBpbmZvKiog4oaSICoqUnVuIGFueXdheSoqLgoKPGEgaWQ9ImRlc2lnbiI+PC9hPgojIyDwn46oIERlc2lnbgoKIyMjIERlZXAgTmF2eQohW0RlZXAgTmF2eV0oaW1hZ2VzL3RoZW1lLWRlZXAtbmF2eS5wbmcpCgojIyMgQ3liZXIgTWludAohW0N5YmVyIE1pbnRdKGltYWdlcy90aGVtZS1jeWJlcm1pbnQtY2FmZS5qcGcpCgojIyMgTmVvbgohW05lb25dKGltYWdlcy90aGVtZS1uZW9uLXJvb20uanBnKQoKIyMjIEUtSW5rCiFbRS1JbmtdKGltYWdlcy90aGVtZS1lLWluay1kZXNrLmpwZykKCiMjIyBHYW1lIEJveQohW0dhbWUgQm95XShpbWFnZXMvdGhlbWUtZ2FtZWJveS1sYXB0b3AuanBnKQoKPGEgaWQ9InNldHRpbmdzIj48L2E+CiMjIPCflKcgU2V0dGluZ3MKCllvdSBjYW4gY2hhbmdlIHRoZSBudW1iZXIgb2YgZmlzaCwgdGhlIHN3aW1taW5nIHNwZWVkLCBhbmQgdHVybiB0aGUgd2F0ZXIgcGxhbnRzIG9uIG9yIG9mZi4gWW91IGNhbiBhbHNvIHRvZ2dsZSB0aGUgc3VyZmFjZSBmaWxsLCBzd2l0Y2ggdGhlbWVzIChpbmNsdWRpbmcgYSBSYW5kb20gb3B0aW9uKSwgYW5kIHR1cm4gdGhlIGNsb2NrIGRpc3BsYXkgb24gb3Igb2ZmLgoKPGEgaWQ9ImxpY2Vuc2UiPjwvYT4KIyMg8J+TnCBMaWNlbnNlCgrCqSBqdW5vLWNsb3VkLiBBbGwgcmlnaHRzIHJlc2VydmVkLgoKLSAqKkZyZWUgZm9yIHBlcnNvbmFsLCBub24tY29tbWVyY2lhbCB1c2UqKjogWW91IG1heSBmcmVlbHkgdXNlIHRoaXMgc29mdHdhcmUgb24geW91ciBvd24gUEMgZm9yIHBlcnNvbmFsLCBub24tY29tbWVyY2lhbCBwdXJwb3Nlcy4KLSAqKlJlZGlzdHJpYnV0aW9uLCBzYWxlLCBhbmQgbW9kaWZpY2F0aW9uIGFyZSBwcm9oaWJpdGVkKio6IFlvdSBtYXkgbm90IHJlZGlzdHJpYnV0ZSwgc2VsbCwgbW9kaWZ5LCBvciB1cGxvYWQgdGhpcyBzb2Z0d2FyZSB0byBvdGhlciBzaXRlcyBvciBzZXJ2aWNlcy4gUGxlYXNlIGxpbmsgdG8gdGhpcyBwYWdlIHdoZW4gc2hhcmluZy4K
+# 🐠 PolyAquarium screensaver
+
+![PolyAquarium](images/cover.jpg)
+
+
+[![Downloads](https://img.shields.io/github/downloads/juno-cloud/PolyAquarium/total)](https://github.com/juno-cloud/PolyAquarium/releases) [![License](https://img.shields.io/badge/License-Personal%20Use%20Only-blue)](#license-ja) [![Sponsor](https://img.shields.io/badge/Sponsor-ff69b4?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/juno-cloud)
+
+ポリゴンの魚がリアルに泳ぐ、デスクにあるだけで素敵な雰囲気になる、ミニマルデザインでオシャレなスクリーンセーバーです。
+
+## 📑 目次
+
+- [📥 ダウンロード](#download-ja)
+- [💾 インストールの注意点](#install-ja)
+- [🎨 デザイン](#design-ja)
+- [🔧 設定](#settings-ja)
+- [📜 ライセンス](#license-ja)
+- [🇬🇧 English version](#english)
+
+<a id="download-ja"></a>
+## 📥 ダウンロード
+
+**迷ったら通常版（約64MB）：追加インストールなしでそのまま動く。容量を小さくしたいなら Lite版（約0.8MB、.NET 8 が必要）。**
+
+- **[Lite版をダウンロード](https://github.com/juno-cloud/PolyAquarium/releases/download/v1.0.0/PolyAquarium-Lite.zip)**（約 0.8 MB）— readme同梱のzip版です。
+- **[通常版をダウンロード](https://github.com/juno-cloud/PolyAquarium/releases/download/v1.0.0/PolyAquarium.zip)**（約 64 MB）— readme同梱のzip版です。
+
+※ Lite版は .NET 8 が必要です。入っていてもバージョンが古いと更新を求められるので、そのときは案内に従って更新してください。
+
+対応OS：Windows 10 / 11
+
+<a id="install-ja"></a>
+## 💾 インストールの注意点
+
+1. ダウンロードした `.zip` ファイルを解凍し、中の `.scr` ファイルを取り出します。
+2. `.scr` ファイルを右クリックし、**「インストール」** を選択します。Windows 11 で「インストール」がメニューに表示されない場合は、**「その他のオプションを確認」** を開くか、`.scr` ファイルを `C:\Windows\System32`（または `C:\Windows`）へコピーしてください。
+3. 開いた「スクリーンセーバーの設定」画面で待ち時間を指定して **「OK」** を押すと完了です。
+
+> ⚠️ ブラウザに「一般的にダウンロードされていません」などと表示された場合は **「保存」** を選んでください。インストール時や初回実行時に、Windows SmartScreen の「Windows によって PC が保護されました」や、ウイルス対策ソフトの警告が出る場合があります。個人開発ソフトへの確認表示で、ウイルスではありません。SmartScreen は **「詳細情報」→「実行」** で進めます。
+
+<a id="design-ja"></a>
+## 🎨 デザイン
+
+### Deep Navy（濃紺）
+![Deep Navy](images/theme-deep-navy.png)
+
+### Cyber Mint（サイバーミント）
+![Cyber Mint](images/theme-cybermint-cafe.jpg)
+
+### Neon（ネオン）
+![Neon](images/theme-neon-room.jpg)
+
+### E-Ink（Eインク）
+![E-Ink](images/theme-e-ink-desk.jpg)
+
+### Game Boy（ゲームボーイ）
+![Game Boy](images/theme-gameboy-laptop.jpg)
+
+<a id="settings-ja"></a>
+## 🔧 設定
+
+魚の数、泳ぐ速さ、水草のオン・オフができます。他にも、面塗りのオン・オフ、テーマの切り替え（ランダムもあります）、時計表示のオン・オフができます。
+
+<a id="license-ja"></a>
+## 📜 ライセンス
+
+© juno-cloud. All rights reserved.
+
+- **個人利用OK**：ご自身のPCでの個人的・非商用利用は無料でご利用いただけます。
+- **再配布・販売・改変は禁止**：本ソフトウェアを他サイトやサービスへアップロード・販売・改変することを禁止します。共有する際はこのページへのリンクをお願いします。
+
+---
+
+<a id="english"></a>
+# 🇬🇧 English version
+
+![PolyAquarium](images/cover.jpg)
+
+
+[![Downloads](https://img.shields.io/github/downloads/juno-cloud/PolyAquarium/total)](https://github.com/juno-cloud/PolyAquarium/releases) [![License](https://img.shields.io/badge/License-Personal%20Use%20Only-blue)](#license) [![Sponsor](https://img.shields.io/badge/Sponsor-ff69b4?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/juno-cloud)
+
+A minimalist, stylish screensaver where low-poly fish swim with lifelike motion — just having it on your desk creates a lovely atmosphere.
+
+## 📑 Contents
+
+- [📥 Download](#download)
+- [💾 Installation notes](#install)
+- [🎨 Design](#design)
+- [🔧 Settings](#settings)
+- [📜 License](#license)
+
+<a id="download"></a>
+## 📥 Download
+
+**Not sure which to choose? Choose Standard (about 64 MB): it works out of the box, with no extra install. Want a smaller download? Choose Lite (about 0.8 MB, requires .NET 8).**
+
+- **[Download Lite](https://github.com/juno-cloud/PolyAquarium/releases/download/v1.0.0/PolyAquarium-Lite.zip)** (about 0.8 MB) — Zip with readme included.
+- **[Download Standard](https://github.com/juno-cloud/PolyAquarium/releases/download/v1.0.0/PolyAquarium.zip)** (about 64 MB) — Zip with readme included.
+
+Note: Lite requires .NET 8. Even if .NET is already installed, you may be asked to update it when the version is too old — please follow the prompt in that case.
+
+Requires Windows 10 / 11.
+
+<a id="install"></a>
+## 💾 Installation notes
+
+1. Unzip the downloaded `.zip` file and take out the `.scr` file inside.
+2. Right-click the `.scr` file and select **Install**. On Windows 11, if **Install** does not appear in the menu, open **Show more options** first, or copy the `.scr` file into `C:\Windows\System32` (or `C:\Windows`).
+3. In the Screen Saver Settings window, set your idle wait time and click **OK**.
+
+> ⚠️ If your browser says the file "isn't downloaded often" or similar, choose **Keep**. During installation or on first run, Windows SmartScreen ("Windows protected your PC") or your antivirus software may show a warning. This is a standard check for independently developed software — it does not mean the file is a virus. On SmartScreen, choose **More info** → **Run anyway**.
+
+<a id="design"></a>
+## 🎨 Design
+
+### Deep Navy
+![Deep Navy](images/theme-deep-navy.png)
+
+### Cyber Mint
+![Cyber Mint](images/theme-cybermint-cafe.jpg)
+
+### Neon
+![Neon](images/theme-neon-room.jpg)
+
+### E-Ink
+![E-Ink](images/theme-e-ink-desk.jpg)
+
+### Game Boy
+![Game Boy](images/theme-gameboy-laptop.jpg)
+
+<a id="settings"></a>
+## 🔧 Settings
+
+You can change the number of fish, the swimming speed, and turn the water plants on or off. You can also toggle the surface fill, switch themes (including a Random option), and turn the clock display on or off.
+
+<a id="license"></a>
+## 📜 License
+
+© juno-cloud. All rights reserved.
+
+- **Free for personal, non-commercial use**: You may freely use this software on your own PC for personal, non-commercial purposes.
+- **Redistribution, sale, and modification are prohibited**: You may not redistribute, sell, modify, or upload this software to other sites or services. Please link to this page when sharing.
