@@ -73,7 +73,7 @@
 ---
 
 <a id="english"></a>
-# 🇬🇧 English version
+# English
 
 ![PolyAquarium](images/cover.jpg)
 
