@@ -120,7 +120,7 @@ Click **Settings** in the Screen Saver Settings window. Changes are saved automa
 © juno-cloud. All rights reserved.
 
 - **Free for personal, non-commercial use**: You may freely use this software on your own PC for personal, non-commercial purposes.
-- **Redistribution, sale, and modification are prohibited**: You may not redistribute,sell, modify, or upload this software to other sites or services. Please link to this page when sharing.
+- **Redistribution, sale, and modification are prohibited**: You may not redistribute, sell, modify, or upload this software to other sites or services. Please link to this page when sharing.
 
 <a id="support"></a>
 ## ❤️ Support
