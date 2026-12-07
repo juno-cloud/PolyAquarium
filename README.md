@@ -61,6 +61,8 @@ The defining feature is the contrast between the stylish low-polygon geometry an
 3. Right-click the `.scr` file and select **Install**. On Windows 11, if **Install** does not appear in the menu, open **Show more options** first, or copy the `.scr` file into `C:\Windows\System32` (or `C:\Windows`).
 4. In the Screen Saver Settings window, adjust options via **Settings**, set your idle wait time, and click **OK**.
 
+> ⚠️ During installation or on first run, Windows SmartScreen or your antivirus software may show a warning. This is a standard check for independently developed software, not a virus. See the note in the **Download** section above.
+
 <a id="themes"></a>
 ## 🎨 Themes
 
@@ -182,6 +184,8 @@ If you enjoy PolyAquarium, you can support its development via [GitHub Sponsors]
 2. まずは `PolyAquarium-Lite.scr`（Lite版）を使います。うまく動かない・よくわからない場合は `PolyAquarium.scr`（通常版）を使ってください。
 3. `.scr` ファイルを右クリックし、**「インストール」** を選択します。Windows 11 で「インストール」がメニューに表示されない場合は、**「その他のオプションを確認」** を開くか、`.scr` ファイルを `C:\Windows\System32`（または `C:\Windows`）へコピーしてください。
 4. 開いた「スクリーンセーバーの設定」画面で **「設定」** から好みを選び、待ち時間を指定して **「OK」** を押すと完了です（「プレビュー」ボタンでフルスクリーン動作確認ができます）。
+
+> ⚠️ インストール時や初回実行時に、Windows SmartScreen やウイルス対策ソフトの警告が出る場合があります。個人開発ソフトへの確認表示で、ウイルスではありません。詳しくは上の **ダウンロード** 節の注意を見てください。
 
 <a id="themes-ja"></a>
 ## 🎨 テーマ / Themes
