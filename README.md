@@ -1,6 +1,6 @@
 # 🐠 PolyAquarium screensaver
 
-[![Downloads](https://img.shields.io/github/downloads/juno-cloud/PolyAquarium/total)](https://github.com/juno-cloud/PolyAquarium/releases) [![License](https://img.shields.io/badge/License-Personal%20Use%20Only-blue)](#license)
+[![Downloads](https://img.shields.io/github/downloads/juno-cloud/PolyAquarium/total)](https://github.com/juno-cloud/PolyAquarium/releases) [![License](https://img.shields.io/badge/License-Personal%20Use%20Only-blue)](#license) [![Sponsor](https://img.shields.io/badge/%E2%9D%A4%EF%B8%8F%20Sponsor-ff69b4?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/juno-cloud)
 
 > リアルな魚が苦手な人でも楽しめる、ミニマルで落ち着くローポリアクアリウム  
 > A minimalist, calming low-poly aquarium, enjoyable even for people who find realistic fish unsettling.
@@ -127,9 +127,7 @@ Click **Settings** in the Screen Saver Settings window. Changes are saved automa
 
 If you enjoy PolyAquarium, you can support its development via [GitHub Sponsors](https://github.com/sponsors/juno-cloud). Thank you!
 
-[![Sponsor](https://img.shields.io/badge/%E2%9D%A4%EF%B8%8F%20Sponsor-ff69b4?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/juno-cloud)
-
----
+--
 
 <a id="japanese"></a>
 # 🇯🇵 日本語版 / Japanese version
@@ -249,4 +247,3 @@ If you enjoy PolyAquarium, you can support its development via [GitHub Sponsors]
 
 PolyAquarium を気に入っていただけたら、[GitHub Sponsors](https://github.com/sponsors/juno-cloud) から開発を応援していただけると嬉しいです。ありがとうございます！
 
-[![Sponsor](https://img.shields.io/badge/%E2%9D%A4%EF%B8%8F%20Sponsor-ff69b4?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/juno-cloud)
