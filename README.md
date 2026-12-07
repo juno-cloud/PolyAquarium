@@ -55,6 +55,8 @@
 ### Game Boy（ゲームボーイ）
 ![Game Boy](images/theme-gameboy-laptop.jpg)
 
+※ 画像は開発中のアプリ版です。スクリーンセーバー版には時計モードが入っています。
+
 <a id="settings-ja"></a>
 ## 🔧 設定
 
@@ -126,6 +128,8 @@ Requires Windows 10 / 11.
 
 ### Game Boy
 ![Game Boy](images/theme-gameboy-laptop.jpg)
+
+*The image shows the app version now in development. The screensaver version includes a clock mode.*
 
 <a id="settings"></a>
 ## 🔧 Settings
