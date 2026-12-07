@@ -14,7 +14,7 @@
 - [🎨 デザイン](#design-ja)
 - [🔧 設定](#settings-ja)
 - [📜 ライセンス](#license-ja)
-- [🇬🇧 English version](#english)
+- [✒️English](#english)
 
 <a id="download-ja"></a>
 ## 📥 ダウンロード
