@@ -127,7 +127,7 @@ Click **Settings** in the Screen Saver Settings window. Changes are saved automa
 
 If you enjoy PolyAquarium, you can support its development via [GitHub Sponsors](https://github.com/sponsors/juno-cloud). Thank you!
 
---
+---
 
 <a id="japanese"></a>
 # 🇯🇵 日本語版 / Japanese version
