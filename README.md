@@ -1,5 +1,7 @@
 # 🐠 PolyAquarium screensaver
 
+[[English]](#english)
+
 ![PolyAquarium](images/cover.jpg)
 
 
@@ -14,7 +16,6 @@
 - [🎨 デザイン](#design-ja)
 - [🔧 設定](#settings-ja)
 - [📜 ライセンス](#license-ja)
-- [✒️English](#english)
 
 <a id="download-ja"></a>
 ## 📥 ダウンロード
