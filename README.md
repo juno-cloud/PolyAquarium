@@ -1,7 +1,5 @@
 # 🐠 PolyAquarium screensaver
 
-
-
 [![Downloads](https://img.shields.io/github/downloads/juno-cloud/PolyAquarium/total)](https://github.com/juno-cloud/PolyAquarium/releases) [![License](https://img.shields.io/badge/License-Personal%20Use%20Only-blue)](#license)
 
 > リアルな魚が苦手な人でも楽しめる、ミニマルで落ち着くローポリアクアリウム  
@@ -122,13 +120,7 @@ Click **Settings** in the Screen Saver Settings window. Changes are saved automa
 © juno-cloud. All rights reserved.
 
 - **Free for personal, non-commercial use**: You may freely use this software on your own PC for personal, non-commercial purposes.
-- **Redistribution, sale, and modification are prohibited**: You may not redistribute,
--
-- sell, modify, or upload this software to
--
-- other sites or services. Please link to
--
-- this page when sharing.
+- **Redistribution, sale, and modification are prohibited**: You may not redistribute,sell, modify, or upload this software to other sites or services. Please link to this page when sharing.
 
 <a id="support"></a>
 ## ❤️ Support
