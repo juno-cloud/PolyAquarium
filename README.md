@@ -20,9 +20,9 @@
 <a id="download-ja"></a>
 ## 📥 ダウンロード
 
-**迷ったら通常版（約64MB）：追加インストールなしでそのまま動く。容量を小さくしたいなら Lite版（約0.8MB、.NET 8 が必要）。**
+**迷ったら通常版（約64MB）：追加インストールなしでそのまま動く。容量を小さくしたいなら Lite版（約1.2MB、.NET 8 が必要）。**
 
-- **[Lite版をダウンロード](https://github.com/juno-cloud/PolyAquarium/releases/download/v1.0.0/PolyAquarium-Lite.zip)**（約 0.8 MB）— readme同梱のzip版です。
+- **[Lite版をダウンロード](https://github.com/juno-cloud/PolyAquarium/releases/download/v1.0.0/PolyAquarium-Lite.zip)**（約 1.2 MB）— readme同梱のzip版です。
 - **[通常版をダウンロード](https://github.com/juno-cloud/PolyAquarium/releases/download/v1.0.0/PolyAquarium.zip)**（約 64 MB）— readme同梱のzip版です。
 
 ※ Lite版は .NET 8 が必要です。入っていてもバージョンが古いと更新を求められるので、そのときは案内に従って更新してください。
@@ -36,25 +36,30 @@
 2. `.scr` ファイルを右クリックし、**「インストール」** を選択します。Windows 11 で「インストール」がメニューに表示されない場合は、**「その他のオプションを確認」** を開くか、`.scr` ファイルを `C:\Windows\System32`（または `C:\Windows`）へコピーしてください。
 3. 開いた「スクリーンセーバーの設定」画面で待ち時間を指定して **「OK」** を押すと完了です。
 
-> ⚠️ ブラウザに「一般的にダウンロードされていません」などと表示された場合は **「保存」** を選んでください。インストール時や初回実行時に、Windows SmartScreen の「Windows によって PC が保護されました」や、ウイルス対策ソフトの警告が出る場合があります。個人開発ソフトへの確認表示で、ウイルスではありません。SmartScreen は **「詳細情報」→「実行」** で進めます。
+> ⚠️ **以下の警告が表示される可能性があります（個人開発の未署名 `.scr` ソフトに対する確認・誤検知であり、ウイルスではありません）**
+> - **ブラウザの警告**：「一般的にダウンロードされていません」などと表示された場合は **「保存」** を選んでください。
+> - **Windows SmartScreen**：「Windows によって PC が保護されました」と表示された場合は **「詳細情報」→「実行」** で進めます。
+> - **ウイルス対策ソフト**：誤検知で警告や隔離（ブロック）された場合は、隔離からの復元や **除外（許可）設定を行って解除** してからお使いください。
 
 <a id="design-ja"></a>
 ## 🎨 デザイン
 
 ### Deep Navy（濃紺）
-![Deep Navy](images/theme-deep-navy.png)
+<p align="center"><img src="images/theme-deep-navy.gif" alt="Deep Navy" width="512"></p>
+
+※ アニメーションGIFのため少しカクカクしていますが、実際はもっとなめらかに動きます。
 
 ### Cyber Mint（サイバーミント）
-![Cyber Mint](images/theme-cybermint-cafe.jpg)
+<p align="center"><img src="images/theme-cybermint-cafe.jpg" alt="Cyber Mint" width="512"></p>
 
 ### Neon（ネオン）
-![Neon](images/theme-neon-room.jpg)
+<p align="center"><img src="images/theme-neon-room.jpg" alt="Neon" width="512"></p>
 
 ### E-Ink（Eインク）
-![E-Ink](images/theme-e-ink-desk.jpg)
+<p align="center"><img src="images/theme-e-ink-desk.jpg" alt="E-Ink" width="512"></p>
 
 ### Game Boy（ゲームボーイ）
-![Game Boy](images/theme-gameboy-laptop.jpg)
+<p align="center"><img src="images/theme-gameboy-laptop.jpg" alt="Game Boy" width="512"></p>
 
 ※ 画像は開発中のアプリ版です。スクリーンセーバー版には時計モードが入っています。
 
@@ -94,9 +99,9 @@ A minimalist, stylish screensaver where low-poly fish swim with lifelike motion 
 <a id="download"></a>
 ## 📥 Download
 
-**Not sure which to choose? Choose Standard (about 64 MB): it works out of the box, with no extra install. Want a smaller download? Choose Lite (about 0.8 MB, requires .NET 8).**
+**Not sure which to choose? Choose Standard (about 64 MB): it works out of the box, with no extra install. Want a smaller download? Choose Lite (about 1.2 MB, requires .NET 8).**
 
-- **[Download Lite](https://github.com/juno-cloud/PolyAquarium/releases/download/v1.0.0/PolyAquarium-Lite.zip)** (about 0.8 MB) — Zip with readme included.
+- **[Download Lite](https://github.com/juno-cloud/PolyAquarium/releases/download/v1.0.0/PolyAquarium-Lite.zip)** (about 1.2 MB) — Zip with readme included.
 - **[Download Standard](https://github.com/juno-cloud/PolyAquarium/releases/download/v1.0.0/PolyAquarium.zip)** (about 64 MB) — Zip with readme included.
 
 Note: Lite requires .NET 8. Even if .NET is already installed, you may be asked to update it when the version is too old — please follow the prompt in that case.
@@ -110,25 +115,30 @@ Requires Windows 10 / 11.
 2. Right-click the `.scr` file and select **Install**. On Windows 11, if **Install** does not appear in the menu, open **Show more options** first, or copy the `.scr` file into `C:\Windows\System32` (or `C:\Windows`).
 3. In the Screen Saver Settings window, set your idle wait time and click **OK**.
 
-> ⚠️ If your browser says the file "isn't downloaded often" or similar, choose **Keep**. During installation or on first run, Windows SmartScreen ("Windows protected your PC") or your antivirus software may show a warning. This is a standard check for independently developed software — it does not mean the file is a virus. On SmartScreen, choose **More info** → **Run anyway**.
+> ⚠️ **You may see the following warnings (these are standard checks or false positives for unsigned `.scr` software from an independent developer — it is not a virus)**
+> - **Browser warning**: If your browser says the file "isn't downloaded often" or similar, choose **Keep**.
+> - **Windows SmartScreen**: If "Windows protected your PC" appears, choose **More info** → **Run anyway**.
+> - **Antivirus software**: If your antivirus blocks or quarantines the file as a false positive, please restore/unblock it or **add it to your exclusions (allowlist)** to use it.
 
 <a id="design"></a>
 ## 🎨 Design
 
 ### Deep Navy
-![Deep Navy](images/theme-deep-navy.png)
+<p align="center"><img src="images/theme-deep-navy.gif" alt="Deep Navy" width="512"></p>
+
+*The preview looks slightly choppy because it is a lightweight animated GIF — the actual screensaver runs much more smoothly.*
 
 ### Cyber Mint
-![Cyber Mint](images/theme-cybermint-cafe.jpg)
+<p align="center"><img src="images/theme-cybermint-cafe.jpg" alt="Cyber Mint" width="512"></p>
 
 ### Neon
-![Neon](images/theme-neon-room.jpg)
+<p align="center"><img src="images/theme-neon-room.jpg" alt="Neon" width="512"></p>
 
 ### E-Ink
-![E-Ink](images/theme-e-ink-desk.jpg)
+<p align="center"><img src="images/theme-e-ink-desk.jpg" alt="E-Ink" width="512"></p>
 
 ### Game Boy
-![Game Boy](images/theme-gameboy-laptop.jpg)
+<p align="center"><img src="images/theme-gameboy-laptop.jpg" alt="Game Boy" width="512"></p>
 
 *The image shows the app version now in development. The screensaver version includes a clock mode.*
 
